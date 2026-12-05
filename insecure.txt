@@ -1,0 +1,1 @@
+koishi-plugin-rina-currency@0.1.6: native modules not allowed
